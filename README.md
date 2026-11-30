@@ -60,14 +60,6 @@ docker run --rm -p 127.0.0.1:8000:8000 kompre-perpustakaan
 ```
 
 Dari terminal kedua, jalankan `python client.py list`. Gunakan Ctrl+C di terminal Docker untuk menghentikan container.
-
-## Kerangka video demo 13 menit
-
-| Waktu | Isi |
-| --- | --- |
-| 0:00–1:00 | Perkenalan nama, NIM, kelas, dan fitur aplikasi. |
-| 1:00–5:30 | Tunjukkan repositori publik dan `git log --oneline`. Jelaskan dictionary, perulangan, perhitungan jumlah buku, encapsulation, dan inheritance. |
-| 5:30–9:00 | Peragakan request-response JSON. Pinjam buku, ulangi peminjaman untuk menunjukkan 409, lalu demonstrasikan ID yang tidak ada dan nama kosong. |
+ buku, ulangi peminjaman untuk menunjukkan 409, lalu demonstrasikan ID yang tidak ada dan nama kosong. |
 | 9:00–13:00 | Jelaskan Dockerfile, jalankan `docker build` dan `docker run` di terminal, lalu uji katalog dan peminjaman dalam container. |
 
-Rekam layar minimal 720p dengan narasi yang jelas. Setelah video diunggah, uji tautan Google Drive dari jendela privat dan kumpulkan tautan repositori atau dokumen melalui LMS atau formulir yang ditentukan.
