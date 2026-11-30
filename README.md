@@ -7,7 +7,7 @@ Proyek kompre Pemrograman. Server menyediakan katalog buku dan menangani peminja
 - Nama — [Eka Ratna Sari]
 - NIM — [2371020068]
 - Kelompok — [8]
-- Repositori GitHub publik — [isi tautan]
+- Repositori GitHub publik — [[kompre-perpustakaan](https://github.com/sariekaratna203-stack/kompre-perpustakaan)]
 - Video Google Drive — [isi tautan dengan akses Siapa saja yang memiliki link, Viewer]
 
 ## Jalankan secara lokal
