@@ -4,9 +4,9 @@ Proyek kompre Pemrograman. Server menyediakan katalog buku dan menangani peminja
 
 ## Identitas dan tautan pengumpulan
 
-- Nama — [isi nama]
-- NIM — [isi NIM]
-- Kelas — [isi kelas]
+- Nama — [Eka Ratna Sari]
+- NIM — [2371020068]
+- Kelompok — [8]
 - Repositori GitHub publik — [isi tautan]
 - Video Google Drive — [isi tautan dengan akses Siapa saja yang memiliki link, Viewer]
 
