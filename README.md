@@ -8,7 +8,7 @@ Proyek kompre Pemrograman. Server menyediakan katalog buku dan menangani peminja
 - NIM — [2371020068]
 - Kelompok — [8]
 - Repositori GitHub publik — [[kompre-perpustakaan](https://github.com/sariekaratna203-stack/kompre-perpustakaan)]
-- Video Google Drive — [isi tautan dengan akses Siapa saja yang memiliki link, Viewer]
+- Video Google Drive — [[isi tautan dengan akses Siapa saja yang memiliki link, Viewe](https://drive.google.com/drive/folders/18SGOK1cBbDhfKy72jdnPTYHAOgXZaSSb?usp=sharing)]
 
 ## Jalankan secara lokal
 
@@ -21,16 +21,13 @@ python app.py
 Buka terminal kedua dan jalankan perintah berikut secara berurutan.
 
 ```console
-python client.py list
-python client.py detail 3
-python client.py borrow 1 "Nama Peminjam"
-python client.py borrow 1 "Peminjam Kedua"
-python client.py return 1
+python client.py borrow 1 "Nana"
+python client.py borrow 1 "Nana"
 python client.py detail 999
-python client.py borrow 2 ""
+python client.py return 1
 ```
 
-Perintah di atas menghasilkan status 200, 200, 200, 409, 200, 404, lalu 400. Data disimpan di memori dan kembali ke katalog awal setiap server dimulai ulang.
+Perintah di atas menghasilkan status 200, 409, 404, lalu 200. Data disimpan di memori dan kembali ke katalog awal setiap server dimulai ulang.
 
 ## REST API
 
